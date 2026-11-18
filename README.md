@@ -254,6 +254,7 @@ cover the rest of the reproduction.
 | `requirements.txt` | Python packages |
 | `sources/` | downloaded material for local reference; not committed (see `.gitignore`) |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
+| `additional_checks/second_reproduction/` | an independent second reproduction of the same 63 cells (its own `README.md`, `replay.py`, `replay.m`, `checks.py`), started from the PMC PDF screen. It adds a window scan of the first 3,000 draws (only the three SD stretches fit), the constant-coefficient-of-variation alternative, a check of reference 6, and a screen of all 12 tables (`screen/`, only the three SD columns match) |
 
 ## Run
 

@@ -1,0 +1,8 @@
+c0,c1,c2,c3
+Items,LowerLimit,UpperLimit,Goal
+Independent variables,,,
+Limestone powder,0,10%,In range
+Response variables,,,
+Strength at 28 days(MPa),27.41,50.4,"28-day strength ≥ 30, 35, 40, or 45"
+Flow(mm),160,253,Flow ≥ 160
+CO2 emissions(kg/m3),501.59,1052.04,Minimum

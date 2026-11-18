@@ -1,0 +1,6 @@
+c0,c1,c2,c3,c4
+Optimal Combinations,Flow(mm),28-Day Strength(MPa),CO2 Emissions(kg/kg),CompositeDesirability
+Mix-30,162.36,30.00,0.4359,0.977
+Mix-35,173.33,35.00,0.479,0.877
+Mix-40,190.78,40.00,0.531,0.757
+Mix-45,213.66,45.00,0.595,0.610
