@@ -11,6 +11,10 @@
 
 Run-Sheng Lin, Yongpang Liao, Yi Han, Seokhoon Oh, Ki-Bong Park, Hyun-Min Yang, Xiao-Yong Wang, Bo Yang, Li-Yi Meng. "Low-CO2 Optimization Design of Quaternary Binder Containing Calcined Clay, Slag, and Limestone." *Materials* 2023, 16(19), 6385. DOI: [10.3390/ma16196385](https://doi.org/10.3390/ma16196385). Europe PMC: [PMC10573860](https://europepmc.org/article/MED/37834521).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 5, "Test results and CO2 emissions", lists for 21 cement-paste mixtures M1-M21 (a Box-Behnken design of limestone, calcined clay and slag replacing cement, Table 3) a mean and a "Standard Deviation" for 3-day strength, 28-day strength and flow, and a mean CO2 emission. What the paper says about it:
@@ -188,7 +192,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "This research was supported by the Yunnan Fundamental Research Projects (grant No. 202201BE070001-010 and 202301AU070182) and by the National Research Foundation of Korea (NRF) grant funded by the Korean government (MSIT) (No. RS-2023-00208720 and No. 2022R1F1A1073440). This work was also supported by the Nuclear Safety Research Program through the Korea Foundation Of Nuclear Safety (KoFONS) using the financial resources granted by the Nuclear Safety and Security Commission (NSSC) of the Republic of Korea (No. 1075001384)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
